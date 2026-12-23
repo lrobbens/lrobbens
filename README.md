@@ -1,1 +1,1 @@
-[![Pixscape — Enchanted Forest](./pixscape.png)](https://pixscape.games/)
+[![Pixscape — Enchanted Forest](./pixscape.gif)](https://pixscape.games/)
